@@ -1,0 +1,8 @@
+ID,Name,Department,Salary,JoiningDate,Status
+101,"Rahul Sharma","IT",75000.0,2022-01-10,ACTIVE
+102,"Priya Patel","HR",55000.0,2021-05-15,ACTIVE
+103,"Amit Verma","Finance",100000.0,2020-03-20,ACTIVE
+104,"Sneha Gupta","IT",95000.0,2019-07-12,ON_LEAVE
+105,"Karan Mehta","Marketing",60000.0,2023-02-18,ACTIVE
+106,"Neha Singh","HR",65000.0,2022-08-25,INACTIVE
+107,"Vikas Kumar","Finance",90000.0,2018-11-05,ACTIVE
