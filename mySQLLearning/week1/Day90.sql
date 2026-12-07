@@ -28,7 +28,7 @@ SELECT
     employee_id,
     employee_name,
     department
-FROM dml_practice
+FROM dml_practice;
 
 -- Retrieve only the phone column.
 SELECT 
